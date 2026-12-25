@@ -4,6 +4,8 @@
 
 # Make exceptions for specific hidden directories/files.
 !.gitignore
+!.github/
+!.github/workflows/
 !.gitlab/**
 
 # Editor/IDE temporary files
